@@ -37,7 +37,7 @@ Obtain each jar/war file from Maven and place each into its own directory on you
 | Message Monitor   | [direct-msg-monitor-sboot.jar](https://repo.maven.apache.org/maven2/org/nhind/direct-msg-monitor-sboot/9.0.0/direct-msg-monitor-sboot-9.0.0.jar) | `message-monitor` |
 | SMTP/MQ Gateway   | [direct-smtp-mq-gateway.jar](https://repo.maven.apache.org/maven2/org/nhind/direct-smtp-mq-gateway/9.0.0/direct-smtp-mq-gateway-9.0.0.jar) | `smtp-gateway`  |
 | Security and Trust Agent | [direct-sta-sboot.jar](https://repo.maven.apache.org/maven2/org/nhind/direct-sta-sboot/9.0.0/direct-sta-sboot-9.0.0.jar) | `sta` |
-| James             | [direct-james-server](https://repo.maven.apache.org/maven2/org/nhind/direct-james-server/9.0.0/direct-james-server-9.0.0.jar) | `james` |
+| James             | [direct-james-server](https://repo.maven.apache.org/maven2/org/nhind/direct-james-server/9.0.1/direct-james-server-9.0.1.jar) | `james` |
 | XD                | [xd.war](https://repo.maven.apache.org/maven2/org/nhind/xd/9.0.0/xd-9.0.0.war) | `xd` |
 
 ## Launch Microservices
