@@ -50,9 +50,9 @@
 	<property name="james3.stage.lib.dir" value="${james3.stage.dir}/james-server-jpa-guice.lib"></property>
 	
 	<!-- tomcat properties -->
-	<property name="tomcat.binary.url" value="https://downloads.apache.org/tomcat/tomcat-9/v9.0.111/bin/apache-tomcat-9.0.111.tar.gz"></property>
-	<property name="tomcat.binary.zip" value="${build.download.dir}/apache-tomcat-9.0.111.tar.gz"></property>
-	<property name="tomcat.stage.dir" value="${env.DIRECT_INSTALL_DIR}/apache-tomcat-9.0.111"></property>
+	<property name="tomcat.binary.url" value="https://downloads.apache.org/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz"></property>
+	<property name="tomcat.binary.zip" value="${build.download.dir}/apache-tomcat-9.0.125.tar.gz"></property>
+	<property name="tomcat.stage.dir" value="${env.DIRECT_INSTALL_DIR}/apache-tomcat-9.0.125"></property>
 	<property name="tomcat.webapp.dir" value="${tomcat.stage.dir}/webapps"></property>
 	<property name="tomcat.bin.dir" value="${tomcat.stage.dir}/bin"></property>	
 	<property name="dnsservices.stage.dir" value="${env.DIRECT_INSTALL_DIR}/DirectDNSServer"></property>
@@ -204,7 +204,7 @@
 		<fail unless="env.DIRECT_INSTALL_DIR" message="Environment variable DIRECT_INSTALL_DIR is not set"></fail>
 
 		<!-- get the apache james 3 binary install package -->
-		<available file="${apache.james3.binary.tar.gz}" property="apache.james3.download.exists"></available>
+		<available file="${apache.james3.binary.zip}" property="apache.james3.download.exists"></available>
 		<antcall target="get-james3"></antcall>		
 		
 		
